@@ -26,4 +26,5 @@ quote.textContent = quotes[Math.floor(Math.random() * quotes.length)];
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("service-worker.js");
 }
+"""it is a very important change in this file"""
 
