@@ -2,6 +2,8 @@ const input = document.querySelector("#taskInput");
 const addBtn= document.querySelector("#addBtn");
 const list= document.querySelector("#taskList");
 const quote = document.querySelector("#quote");
+const name = document.querySelector("#name");
+
 const quotes = [
   "Push yourself, because no one else is going to do it for you.",
   "Great things never come from comfort zones.",
